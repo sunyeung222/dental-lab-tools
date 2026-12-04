@@ -1,5 +1,6 @@
 # 30 天 × 每天 3 个小工具路线（共 90 个，全部贴 jinwu 背景：矫治器生产 / 牙科3D打印 / 矫形鞋垫 / 热成型 / QMS）
 仓库：dental-lab-tools（公开，MIT）· 节奏：每天 3 个，不定时上传；每个写完+自测通过才推送
+范围（jinwu 2026-12-04 17:17 定死）：只做 **3D 打印医疗器械** 相关——术前解剖模型、术中手术导板、术后固定支具/外固定、矫形器、植入物、齿科（固定/活动义齿、正畸、种植）、手术缝合线等及其生产质检工具。通用办公/学术类工具一律不做。
 原则：纯标准库优先、零或少依赖；每个工具带 README（中英）与自测；只用合成/公开示例数据，不含公司与患者数据。
 
 ## 质量红线（jinwu 2026-12-04 17:16 追加，凌驾路线本身）
@@ -31,12 +32,12 @@
 - 020 doc-control-index — 受控文件清单生成（编号/版本/生效日期校验）
 - 021 training-matrix — 人员培训矩阵到期预警表
 - 022 batch-record-pack — 批生产记录目录页生成（按工序顺序）
-- 023 supplier-score — 供方评分表（交付/质量/价格加权）
+- 023 supplier-score — 医用打印材料供方评分表（交付/质量/价格加权，含资质证照项）
 - 024 calibration-due — 量具校准到期清单
 - 025 sop-word-count — SOP 字数/条款号完整性检查
 - 026 case-id-checkdigit — 病例编号校验位生成与验证
 - 027 tray-label-gen — 周转盘/工单标签文本生成（CSV 批量）
-- 028 shift-handover-log — 交接班记录模板生成
+- 028 postprocess-flow-card — 打印件后处理流程卡生成（去支撑/清洗/后固化/灭菌，按材料与器械类别）
 - 029 material-usage-est — 膜片/树脂单耗估算（按包围盒与层高）
 - 030 tools-index-gen — 全仓工具索引页自动生成
 
@@ -66,10 +67,10 @@
 - 053 workorder-merge — 多工单 CSV 合并去重
 - 054 barcode-text-verify — 条码文本长度/字符集校验
 - 055 date-shift-calc — 生产日期/到期日批量推算
-- 056 sop-diff-summary — 两版 SOP 文本差异摘要
+- 056 guide-design-check — 手术导板设计参数核对（套筒孔位/导板厚度/固位方式 CSV 核对表）
 - 057 workorder-priority — 工单优先级排序（按交期/工序状态/加急标记，输出今日先做清单）
-- 058 ref-doi-check — 参考文献 DOI 格式校验清单
-- 059 bib-dedup — BibTeX 条目去重
+- 058 denture-base-thickness — 活动义齿基托厚度测点统计（测点 CSV→均值/最薄点/超差）
+- 059 implant-spec-matrix — 种植体/植入物规格矩阵生成（直径×长度×平台，选型速查表）
 - 060 mid-release-pack — 中期打包 v0.5.0 + 索引刷新
 
 ## 第 3 批（Day 21–30，工具 061–090）：综合应用与收官
@@ -92,10 +93,10 @@
 - 077 shift-output-stats — 班次产量统计（按工序）
 - 078 energy-print-est — 打印用电粗估（功率×时长）
 - 079 file-naming-lint — 文件夹命名规范全量检查
-- 080 csv-schema-check — CSV 表头/类型模式校验
+- 080 brace-size-grid — 术后固定支具尺码分级表（肢体围度→尺码与打印缩放比）
 - 081 forming-record-search — 热成型记录检索（按病例编号/日期/机台查 CSV 历史记录）
-- 082 log-tail-summary — 长日志尾部错误摘要提取
-- 083 json-config-validate — 工具配置 JSON 结构校验
+- 082 suture-spec-table — 手术缝合线规格速查表生成（USP 号数/线径范围/常用针型匹配）
+- 083 preop-model-check — 术前解剖模型打印前核对（缩放比例/关键尺寸/标注清单）
 - 084 material-expiry-alert — 膜片/树脂批次有效期预警（库存 CSV→30/7 天到期清单）
 - 085 print-queue-planner — 多机台打印任务排队与交期估算（任务时长+机台占用→完成时间表）
 - 086 repo-health-check — 全仓自测一键跑 + 结果汇总
