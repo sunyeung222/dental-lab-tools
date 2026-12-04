@@ -2,6 +2,12 @@
 仓库：dental-lab-tools（公开，MIT）· 节奏：每天 3 个，不定时上传；每个写完+自测通过才推送
 原则：纯标准库优先、零或少依赖；每个工具带 README（中英）与自测；只用合成/公开示例数据，不含公司与患者数据。
 
+## 质量红线（jinwu 2026-12-04 17:16 追加，凌驾路线本身）
+- 每个工具必须对应一个真实生产/研发痛点，README 写清：解决什么问题、输入什么、输出什么、真实使用示例。
+- 必须是能直接跑的命令行工具（`python3 xxx.py --help` 可用），输出能直接拿去干活，不许写演示玩具、不许占位符/TODO、不许凑数条目。
+- 自测必须用贴近真实的合成数据跑通完整流程，并含至少一个异常/边界用例；只测 import 成功不算过。
+- 路线里某项若做不出真实用途，允许替换为同领域真实需求，并在本文件标注替换原因——宁可换题，不许灌水。
+
 ## 第 1 批（Day 1–10，工具 001–030）：STL/模型 → 热成型 → 鞋垫/FEBio → QMS 基础
 - 001 stl-inspect — STL 体检：三角面数/包围盒/体积/法向/单位提醒 ✅（2026-12-04）
 - 002 stl-thickness-sampler — 按测点表（CSV）统计测厚读数，输出均值/极差/超差标记
@@ -61,7 +67,7 @@
 - 054 barcode-text-verify — 条码文本长度/字符集校验
 - 055 date-shift-calc — 生产日期/到期日批量推算
 - 056 sop-diff-summary — 两版 SOP 文本差异摘要
-- 057 meeting-action-list — 会议纪要行动项提取（Markdown 输入）
+- 057 workorder-priority — 工单优先级排序（按交期/工序状态/加急标记，输出今日先做清单）
 - 058 ref-doi-check — 参考文献 DOI 格式校验清单
 - 059 bib-dedup — BibTeX 条目去重
 - 060 mid-release-pack — 中期打包 v0.5.0 + 索引刷新
@@ -87,11 +93,11 @@
 - 078 energy-print-est — 打印用电粗估（功率×时长）
 - 079 file-naming-lint — 文件夹命名规范全量检查
 - 080 csv-schema-check — CSV 表头/类型模式校验
-- 081 md-table-format — Markdown 表格格式化
+- 081 forming-record-search — 热成型记录检索（按病例编号/日期/机台查 CSV 历史记录）
 - 082 log-tail-summary — 长日志尾部错误摘要提取
 - 083 json-config-validate — 工具配置 JSON 结构校验
-- 084 readme-badge-gen — README 徽章行生成
-- 085 changelog-gen — 按工具目录自动生成 CHANGELOG
+- 084 material-expiry-alert — 膜片/树脂批次有效期预警（库存 CSV→30/7 天到期清单）
+- 085 print-queue-planner — 多机台打印任务排队与交期估算（任务时长+机台占用→完成时间表）
 - 086 repo-health-check — 全仓自测一键跑 + 结果汇总
 - 087 demo-data-gen — 合成示例数据生成器（供各工具演示）
 - 088 quick-start-pack — 一页快速上手（全部工具命令速查）
