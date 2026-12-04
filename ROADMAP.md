@@ -13,7 +13,7 @@
 - 001 stl-inspect — STL 体检：三角面数/包围盒/体积/法向/单位提醒 ✅（2026-12-04）
 - 002 stl-thickness-sampler — 按测点表（CSV）统计测厚读数，输出均值/极差/超差标记 ✅（2026-12-04）
 - 003 batch-rename-stl — 按生产命名规则批量重命名 STL（干跑模式默认） ✅（2026-12-04）
-- 004 stl-split-check — 多实体/孤立壳检查与壳体清单
+- 004 stl-split-check — 多实体/孤立壳检查与壳体清单 ✅（2026-12-04）
 - 005 model-nesting-grid — 矩形排版估算：可排数量与平台利用率
 - 006 stl-repair-report — 只读修复前报告：退化面/重复面/翻面统计
 - 007 thermoforming-log — 热成型参数日志模板生成（机型/膜片/温度/时间）
