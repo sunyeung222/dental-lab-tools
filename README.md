@@ -19,6 +19,7 @@ Rules for this repo:
 | 02 | [stl-thickness-sampler](tools/day02-stl-thickness-sampler/) | Thickness statistics from a point-measurement CSV: mean, range, out-of-tolerance points |
 | 03 | [batch-rename-stl](tools/day03-batch-rename-stl/) | Batch-rename STL files to the production naming rule (dry run by default) |
 | 04 | [stl-split-check](tools/day04-stl-split-check/) | Multi-solid / isolated-shell check: per-shell triangles, size, volume, dust flags |
+| 05 | [model-nesting-grid](tools/day05-model-nesting-grid/) | Build-platform nesting estimate: how many footprints fit, utilization, placement grid |
 
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
