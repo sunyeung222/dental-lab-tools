@@ -16,6 +16,7 @@ Rules for this repo:
 | Day | Tool | What it does |
 |---|---|---|
 | 01 | [stl-inspect](tools/day01-stl-inspect/) | Read-only STL health check: triangles, bounding box, volume, watertightness |
+| 02 | [stl-thickness-sampler](tools/day02-stl-thickness-sampler/) | Thickness statistics from a point-measurement CSV: mean, range, out-of-tolerance points |
 
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
