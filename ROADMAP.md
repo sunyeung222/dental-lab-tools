@@ -16,7 +16,7 @@
 - 004 stl-split-check — 多实体/孤立壳检查与壳体清单 ✅（2026-12-04）
 - 005 model-nesting-grid — 矩形排版估算：可排数量与平台利用率 ✅（2026-12-04）
 - 006 stl-repair-report — 只读修复前报告：退化面/重复面/翻面统计 ✅（2026-12-04）
-- 007 thermoforming-log — 热成型参数日志模板生成（机型/膜片/温度/时间）
+- 007 thermoforming-log — 热成型参数日志模板生成（机型/膜片/温度/时间） ✅（2026-12-04）
 - 008 film-shrink-calc — 膜片拉伸比与局部减薄估算（近似口径标注）
 - 009 postcure-timer — 后固化批次计时与到期表
 - 010 resin-batch-trace — 树脂批次追溯表（批号/开封/用量/模型编号）
