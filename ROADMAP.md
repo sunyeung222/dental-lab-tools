@@ -18,7 +18,7 @@
 - 006 stl-repair-report — 只读修复前报告：退化面/重复面/翻面统计 ✅（2026-12-04）
 - 007 thermoforming-log — 热成型参数日志模板生成（机型/膜片/温度/时间） ✅（2026-12-04）
 - 008 film-shrink-calc — 膜片拉伸比与局部减薄估算（近似口径标注） ✅（2026-12-05）
-- 009 postcure-timer — 后固化批次计时与到期表
+- 009 postcure-timer — 后固化批次计时与到期表 ✅（2026-12-05）
 - 010 resin-batch-trace — 树脂批次追溯表（批号/开封/用量/模型编号）
 - 011 laser-mark-text — 激光打标文本生成（编号规则+校验位）
 - 012 qc-sampling-plan — 生产抽检量表（AQL 思路，非官方查表替代声明）

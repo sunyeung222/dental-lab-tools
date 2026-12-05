@@ -23,6 +23,7 @@ Rules for this repo:
 | 06 | [stl-repair-report](tools/day06-stl-repair-report/) | Read-only pre-repair report: degenerate/duplicate/flipped faces, open & non-manifold edges |
 | 07 | [thermoforming-log](tools/day07-thermoforming-log/) | Thermoforming batch log: machine/film/temperature/times/cases, with recipe range check |
 | 08 | [film-shrink-calc](tools/day08-film-shrink-calc/) | Thermoforming film draw ratio & local thinning estimate (screening approximation) |
+| 09 | [postcure-timer](tools/day09-postcure-timer/) | Post-cure batch timer & due list: CURING / READY / OVERDUE |
 
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
