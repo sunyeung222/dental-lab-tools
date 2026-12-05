@@ -24,6 +24,7 @@ Rules for this repo:
 | 07 | [thermoforming-log](tools/day07-thermoforming-log/) | Thermoforming batch log: machine/film/temperature/times/cases, with recipe range check |
 | 08 | [film-shrink-calc](tools/day08-film-shrink-calc/) | Thermoforming film draw ratio & local thinning estimate (screening approximation) |
 | 09 | [postcure-timer](tools/day09-postcure-timer/) | Post-cure batch timer & due list: CURING / READY / OVERDUE |
+| 10 | [resin-batch-trace](tools/day10-resin-batch-trace/) | Resin batch traceability: lots, usage per job/model, expiry & low-stock flags |
 
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
