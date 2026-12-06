@@ -1,8 +1,7 @@
 # dental-lab-tools
 
 Small, practical tools from a clear-aligner production floor — one new tool every day.
-Built by **Yang Sen** (clear-aligner production technician & independent researcher,
-ORCID [0009-0005-8513-7288](https://orcid.org/0009-0005-8513-7288)).
+Built by a clear-aligner production technician & independent researcher.
 
 Topics: dental 3D printing, clear-aligner manufacturing, thermoforming,
 orthotic insoles, FEBio workflows, and medical-device QMS paperwork.
