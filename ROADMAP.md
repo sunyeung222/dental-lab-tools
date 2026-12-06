@@ -20,7 +20,7 @@
 - 008 film-shrink-calc — 膜片拉伸比与局部减薄估算（近似口径标注） ✅（2026-12-05）
 - 009 postcure-timer — 后固化批次计时与到期表 ✅（2026-12-05）
 - 010 resin-batch-trace — 树脂批次追溯表（批号/开封/用量/模型编号） ✅（2026-12-05）
-- 011 laser-mark-text — 激光打标文本生成（编号规则+校验位）
+- 011 laser-mark-text — 激光打标文本生成（编号规则+校验位） ✅（2026-12-06）
 - 012 qc-sampling-plan — 生产抽检量表（AQL 思路，非官方查表替代声明）
 - 013 insole-size-grid — 鞋码/足长→鞋垫长度分级表
 - 014 febio-log-extract — FEBio .log 收敛步/失败步/墙点 t 值提取

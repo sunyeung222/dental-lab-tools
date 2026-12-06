@@ -25,6 +25,7 @@ Rules for this repo:
 | 08 | [film-shrink-calc](tools/day08-film-shrink-calc/) | Thermoforming film draw ratio & local thinning estimate (screening approximation) |
 | 09 | [postcure-timer](tools/day09-postcure-timer/) | Post-cure batch timer & due list: CURING / READY / OVERDUE |
 | 10 | [resin-batch-trace](tools/day10-resin-batch-trace/) | Resin batch traceability: lots, usage per job/model, expiry & low-stock flags |
+| 11 | [laser-mark-text](tools/day11-laser-mark-text/) | Laser-mark text with check character: device/date/seq/arch/stage, batch marks, read-back verification |
 
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
