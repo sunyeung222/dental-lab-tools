@@ -21,7 +21,7 @@ TOOL = HERE / "thermoforming_log.py"
 
 BASE = ["--machine", "PRESS-01", "--film", "PETG", "--thickness", "0.75",
         "--temp", "165", "--heat-time", "30", "--pressure-time", "15",
-        "--cooling-time", "20", "--operator", "Yang Sen",
+        "--cooling-time", "20", "--operator", "sunyeung222",
         "--date", "2026-12-04"]
 
 

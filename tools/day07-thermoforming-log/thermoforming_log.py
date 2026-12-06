@@ -20,7 +20,7 @@ flagged as warnings, never silently accepted.
 Usage:
     python3 thermoforming_log.py --machine BIO-ART-01 --film PETG \
         --thickness 0.75 --temp 165 --heat-time 30 --pressure-time 15 \
-        --cooling-time 20 --operator "Yang Sen" \
+        --cooling-time 20 --operator "sunyeung222" \
         --cases U2026120401,U2026120402 --out log-2026-12-04.csv
     python3 thermoforming_log.py --template --out template.csv
     python3 thermoforming_log.py --list-films

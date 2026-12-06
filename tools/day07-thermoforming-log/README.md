@@ -15,7 +15,7 @@ Every aligner sheet is thermoformed over a printed model, and the result depends
 ```bash
 python3 thermoforming_log.py --machine PRESS-01 --film PETG --thickness 0.75 \
     --temp 165 --heat-time 30 --pressure-time 15 --cooling-time 20 \
-    --operator "Yang Sen" --cases U2026120401,U2026120402 --out log-2026-12-04.csv
+    --operator "sunyeung222" --cases U2026120401,U2026120402 --out log-2026-12-04.csv
 ```
 
 ## 输出 / Output
@@ -34,13 +34,13 @@ python3 thermoforming_log.py --list-films                    # 膜片参考表
 ```bash
 $ python3 thermoforming_log.py --machine PRESS-01 --film PETG --thickness 0.75 \
     --temp 165 --heat-time 30 --pressure-time 15 --cooling-time 20 \
-    --operator "Yang Sen" --cases U2026120401,U2026120402 --out log-2026-12-04.csv
+    --operator "sunyeung222" --cases U2026120401,U2026120402 --out log-2026-12-04.csv
 logged 2 case(s) to log-2026-12-04.csv: PRESS-01 / PETG 0.75 mm @ 165 °C,
 heat 30 s, pressure 15 s, cooling 20 s — OK
 
 $ python3 thermoforming_log.py --machine PRESS-01 --film PETG --thickness 0.75 \
     --temp 230 --heat-time 30 --pressure-time 15 --cooling-time 20 \
-    --operator "Yang Sen" --cases U2026120403 --out log-2026-12-04.csv --append
+    --operator "sunyeung222" --cases U2026120403 --out log-2026-12-04.csv --append
 logged 1 case(s) to log-2026-12-04.csv: ...
   WARNING: temperature 230 °C outside reference 150–190 °C for PETG
   (reference ranges only — confirm against the film supplier's datasheet)

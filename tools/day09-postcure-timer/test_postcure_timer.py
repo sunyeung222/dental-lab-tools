@@ -24,7 +24,7 @@ def run(*args):
                           capture_output=True, text=True)
 
 
-def add_batch(queue, batch, model, resin, start, duration, operator="Yang Sen"):
+def add_batch(queue, batch, model, resin, start, duration, operator="sunyeung222"):
     return run("--queue", str(queue), "--add", "--batch", batch,
                "--model", model, "--resin", resin, "--start", start,
                "--duration", str(duration), "--operator", operator)

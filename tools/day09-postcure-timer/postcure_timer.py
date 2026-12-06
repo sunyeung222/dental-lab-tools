@@ -23,7 +23,7 @@ and for checking a past/future moment):
 Usage:
     python3 postcure_timer.py --queue queue.csv --add --batch B-1205-03 \\
         --model U2026120507 --resin "Model Resin Grey" --start 2026-12-05T19:30 \\
-        --duration 30 --operator "Yang Sen"
+        --duration 30 --operator "sunyeung222"
     python3 postcure_timer.py --queue queue.csv --status
     python3 postcure_timer.py --queue queue.csv --status --now 2026-12-05T20:05
     python3 postcure_timer.py --queue queue.csv --collect B-1205-03
@@ -190,9 +190,9 @@ def do_template(out: Path) -> int:
         writer = csv.writer(f)
         writer.writerow(COLUMNS)
         writer.writerow(["B-1205-01", "U2026120501", "Model Resin Grey",
-                         "2026-12-05T18:00", "30", "Yang Sen", ""])
+                         "2026-12-05T18:00", "30", "sunyeung222", ""])
         writer.writerow(["B-1205-02", "U2026120503", "Surgical Guide Resin",
-                         "2026-12-05T18:40", "45", "Yang Sen",
+                         "2026-12-05T18:40", "45", "sunyeung222",
                          "guide, handle with care"])
     print(f"template written to {out}")
     return 0
