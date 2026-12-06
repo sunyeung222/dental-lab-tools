@@ -26,6 +26,7 @@ Rules for this repo:
 | 09 | [postcure-timer](tools/day09-postcure-timer/) | Post-cure batch timer & due list: CURING / READY / OVERDUE |
 | 10 | [resin-batch-trace](tools/day10-resin-batch-trace/) | Resin batch traceability: lots, usage per job/model, expiry & low-stock flags |
 | 11 | [laser-mark-text](tools/day11-laser-mark-text/) | Laser-mark text with check character: device/date/seq/arch/stage, batch marks, read-back verification |
+| 12 | [qc-sampling-plan](tools/day12-qc-sampling-plan/) | AQL single-sampling plans (normal inspection): code letter, n, Ac/Re, verdicts, batch CSV |
 
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
