@@ -28,6 +28,7 @@ Rules for this repo:
 | 12 | [qc-sampling-plan](tools/day12-qc-sampling-plan/) | AQL single-sampling plans (normal inspection): code letter, n, Ac/Re, verdicts, batch CSV |
 | 13 | [insole-size-grid](tools/day13-insole-size-grid/) | Foot length / EU / Mondopoint -> insole length, blank dimensions, grading table, asymmetry flag |
 | 14 | [febio-log-extract](tools/day14-febio-log-extract/) | FEBio .log verdict: converged/failed steps, max t, COMPLETED/FAILED/INCOMPLETE, batch sweep table |
+| 15 | [febio-mesh-stats](tools/day15-febio-mesh-stats/) | FEBio .feb pre-flight: nodes/elements per set, material bindings, orphan & dangling references |
 
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
