@@ -27,6 +27,7 @@ Rules for this repo:
 | 11 | [laser-mark-text](tools/day11-laser-mark-text/) | Laser-mark text with check character: device/date/seq/arch/stage, batch marks, read-back verification |
 | 12 | [qc-sampling-plan](tools/day12-qc-sampling-plan/) | AQL single-sampling plans (normal inspection): code letter, n, Ac/Re, verdicts, batch CSV |
 | 13 | [insole-size-grid](tools/day13-insole-size-grid/) | Foot length / EU / Mondopoint -> insole length, blank dimensions, grading table, asymmetry flag |
+| 14 | [febio-log-extract](tools/day14-febio-log-extract/) | FEBio .log verdict: converged/failed steps, max t, COMPLETED/FAILED/INCOMPLETE, batch sweep table |
 
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
