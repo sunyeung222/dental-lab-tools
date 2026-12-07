@@ -26,7 +26,7 @@
 - 013 insole-size-grid — 鞋码/足长→鞋垫长度分级表 ✅（2026-12-06）
 - 014 febio-log-extract — FEBio .log 收敛步/失败步/墙点 t 值提取 ✅（2026-12-07）
 - 015 febio-mesh-stats — .feb 网格单元数/材料分区统计 ✅（2026-12-07）
-- 016 plantar-zone-map — 足底分区面积占比（点云 CSV 输入）
+- 016 plantar-zone-map — 足底分区面积占比（点云 CSV 输入） ✅（2026-12-07）
 - 017 pressure-csv-peak — 足底压力 CSV 分区峰值/均值汇总
 - 018 gcode-print-time — G-code 打印时间/层数估算
 - 019 capa-tracker — CAPA 台账模板+到期提醒
