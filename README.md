@@ -31,6 +31,7 @@ Rules for this repo:
 | 15 | [febio-mesh-stats](tools/day15-febio-mesh-stats/) | FEBio .feb pre-flight: nodes/elements per set, material bindings, orphan & dangling references |
 | 16 | [plantar-zone-map](tools/day16-plantar-zone-map/) | Plantar point cloud -> heel/midfoot/forefoot/toe shares, pressure shares, left-right asymmetry FLAG |
 | 17 | [pressure-csv-peak](tools/day17-pressure-csv-peak/) | Plantar pressure time series -> per-zone peak/mean/PTI, frames above screening threshold, FLAG |
+| 18 | [gcode-print-time](tools/day18-gcode-print-time/) | FDM G-code -> extrusion/travel time, layers, filament length/weight, footprint (lower-bound estimate) |
 
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 

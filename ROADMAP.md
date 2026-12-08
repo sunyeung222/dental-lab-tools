@@ -28,7 +28,7 @@
 - 015 febio-mesh-stats — .feb 网格单元数/材料分区统计 ✅（2026-12-07）
 - 016 plantar-zone-map — 足底分区面积占比（点云 CSV 输入） ✅（2026-12-07）
 - 017 pressure-csv-peak — 足底压力 CSV 分区峰值/均值汇总 ✅（2026-12-08）
-- 018 gcode-print-time — G-code 打印时间/层数估算
+- 018 gcode-print-time — G-code 打印时间/层数估算 ✅（2026-12-08）
 - 019 capa-tracker — CAPA 台账模板+到期提醒
 - 020 doc-control-index — 受控文件清单生成（编号/版本/生效日期校验）
 - 021 training-matrix — 人员培训矩阵到期预警表
