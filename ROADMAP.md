@@ -31,7 +31,7 @@
 - 018 gcode-print-time — G-code 打印时间/层数估算 ✅（2026-12-08）
 - 019 capa-tracker — CAPA 台账模板+到期提醒 ✅（2026-12-08）
 - 020 doc-control-index — 受控文件清单生成（编号/版本/生效日期校验） ✅（2026-12-08）
-- 021 training-matrix — 人员培训矩阵到期预警表
+- 021 training-matrix — 人员培训矩阵到期预警表 ✅（2026-12-08）
 - 022 batch-record-pack — 批生产记录目录页生成（按工序顺序）
 - 023 supplier-score — 医用打印材料供方评分表（交付/质量/价格加权，含资质证照项）
 - 024 calibration-due — 量具校准到期清单

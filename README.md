@@ -36,6 +36,8 @@ Rules for this repo:
 
 | 20 | [doc-control-index](tools/day20-doc-control-index/) | Controlled-document register -> validated current index, duplicate/future-effective/review-due warnings |
 
+| 21 | [training-matrix](tools/day21-training-matrix/) | Training matrix -> overdue/due-soon/failed training and role-requirement gaps |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
