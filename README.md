@@ -34,6 +34,8 @@ Rules for this repo:
 | 18 | [gcode-print-time](tools/day18-gcode-print-time/) | FDM G-code -> extrusion/travel time, layers, filament length/weight, footprint (lower-bound estimate) |
 | 19 | [capa-tracker](tools/day19-capa-tracker/) | CAPA register CSV -> overdue/due-soon/effectiveness action list, aging buckets, data-quality warnings |
 
+| 20 | [doc-control-index](tools/day20-doc-control-index/) | Controlled-document register -> validated current index, duplicate/future-effective/review-due warnings |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
