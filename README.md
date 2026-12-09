@@ -39,6 +39,7 @@ Rules for this repo:
 | 21 | [training-matrix](tools/day21-training-matrix/) | Training matrix -> overdue/due-soon/failed training and role-requirement gaps |
 
 | 22 | [batch-record-pack](tools/day22-batch-record-pack/) | Batch-record cover/index page from device templates (aligner/guide/insole/denture/splint/model) or custom steps CSV |
+| 23 | [supplier-score](tools/day23-supplier-score/) | Medical printing-material supplier scorecard: licence gate (expired = disqualified), delivery/quality/price weighting |
 
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 

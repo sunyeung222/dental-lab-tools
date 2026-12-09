@@ -33,7 +33,7 @@
 - 020 doc-control-index — 受控文件清单生成（编号/版本/生效日期校验） ✅（2026-12-08）
 - 021 training-matrix — 人员培训矩阵到期预警表 ✅（2026-12-08）
 - 022 batch-record-pack — 批生产记录目录页生成（按工序顺序） ✅（2026-12-08）
-- 023 supplier-score — 医用打印材料供方评分表（交付/质量/价格加权，含资质证照项）
+- 023 supplier-score — 医用打印材料供方评分表（交付/质量/价格加权，含资质证照项） ✅（2026-12-09）
 - 024 calibration-due — 量具校准到期清单
 - 025 sop-word-count — SOP 字数/条款号完整性检查
 - 026 case-id-checkdigit — 病例编号校验位生成与验证
