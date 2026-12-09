@@ -45,6 +45,8 @@ Rules for this repo:
 
 | 26 | [case-id-checkdigit](tools/day26-case-id-checkdigit/) | Case IDs with Luhn mod-36 check character: issue batches, verify hand-copied IDs / CSV column, duplicate flag |
 
+| 27 | [tray-label-gen](tools/day27-tray-label-gen/) | Work-order CSV -> validated tray labels: rush-first sort, OVERDUE marks, duplicate-tray rejection, checkbox steps |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
