@@ -47,6 +47,8 @@ Rules for this repo:
 
 | 27 | [tray-label-gen](tools/day27-tray-label-gen/) | Work-order CSV -> validated tray labels: rush-first sort, OVERDUE marks, duplicate-tray rejection, checkbox steps |
 
+| 28 | [postprocess-flow-card](tools/day28-postprocess-flow-card/) | Device x material post-processing flow card: hold points, forbidden ops, unsafe-combination refusal, cure-batch math |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
