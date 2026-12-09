@@ -35,7 +35,7 @@
 - 022 batch-record-pack — 批生产记录目录页生成（按工序顺序） ✅（2026-12-08）
 - 023 supplier-score — 医用打印材料供方评分表（交付/质量/价格加权，含资质证照项） ✅（2026-12-09）
 - 024 calibration-due — 量具校准到期清单 ✅（2026-12-09）
-- 025 sop-word-count — SOP 字数/条款号完整性检查
+- 025 sop-word-count — SOP 字数/条款号完整性检查 ✅（2026-12-09）
 - 026 case-id-checkdigit — 病例编号校验位生成与验证
 - 027 tray-label-gen — 周转盘/工单标签文本生成（CSV 批量）
 - 028 postprocess-flow-card — 打印件后处理流程卡生成（去支撑/清洗/后固化/灭菌，按材料与器械类别）

@@ -41,6 +41,7 @@ Rules for this repo:
 | 22 | [batch-record-pack](tools/day22-batch-record-pack/) | Batch-record cover/index page from device templates (aligner/guide/insole/denture/splint/model) or custom steps CSV |
 | 23 | [supplier-score](tools/day23-supplier-score/) | Medical printing-material supplier scorecard: licence gate (expired = disqualified), delivery/quality/price weighting |
 | 24 | [calibration-due](tools/day24-calibration-due/) | Measuring-equipment register -> overdue (stop-use) / due-soon / OK list, missing-certificate warnings |
+| 25 | [sop-word-count](tools/day25-sop-word-count/) | SOP check: CJK+Latin word count, clause gaps/duplicates/orphans, required sections, placeholders |
 
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
