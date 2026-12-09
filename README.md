@@ -43,6 +43,8 @@ Rules for this repo:
 | 24 | [calibration-due](tools/day24-calibration-due/) | Measuring-equipment register -> overdue (stop-use) / due-soon / OK list, missing-certificate warnings |
 | 25 | [sop-word-count](tools/day25-sop-word-count/) | SOP check: CJK+Latin word count, clause gaps/duplicates/orphans, required sections, placeholders |
 
+| 26 | [case-id-checkdigit](tools/day26-case-id-checkdigit/) | Case IDs with Luhn mod-36 check character: issue batches, verify hand-copied IDs / CSV column, duplicate flag |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
