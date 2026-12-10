@@ -57,6 +57,8 @@ Rules for this repo:
 
 | 32 | [stl-z-height-slice](tools/day32-stl-z-height-slice/) | STL Z-slice profile: per-layer area, area jumps, empty layers, resin print-time estimate |
 
+| 33 | [mesh-edge-audit](tools/day33-mesh-edge-audit/) | Mesh quality audit: edge-length distribution, micro/long edges, slivers, manifoldness |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
