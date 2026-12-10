@@ -49,6 +49,8 @@ Rules for this repo:
 
 | 28 | [postprocess-flow-card](tools/day28-postprocess-flow-card/) | Device x material post-processing flow card: hold points, forbidden ops, unsafe-combination refusal, cure-batch math |
 
+| 29 | [material-usage-est](tools/day29-material-usage-est/) | Resin / thermoforming-film usage per part: bounding box x fill + supports + waste, film grid nesting & trim waste |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
