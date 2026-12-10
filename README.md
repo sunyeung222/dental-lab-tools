@@ -51,6 +51,8 @@ Rules for this repo:
 
 | 29 | [material-usage-est](tools/day29-material-usage-est/) | Resin / thermoforming-film usage per part: bounding box x fill + supports + waste, film grid nesting & trim waste |
 
+| 30 | [tools-index-gen](tools/day30-tools-index-gen/) | Tool index generator & checker: scan tools/ tree, build Markdown index from READMEs, flag missing/stale rows |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
