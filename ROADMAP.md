@@ -43,7 +43,7 @@
 - 030 tools-index-gen — 全仓工具索引页自动生成 ✅（2026-12-10）
 
 ## 第 2 批（Day 11–20，工具 031–060）：进阶与数据处理
-- 031 stl-scale-check — STL 尺寸与目标尺寸偏差比对（缩放错误侦测）
+- 031 stl-scale-check — STL 尺寸与目标尺寸偏差比对（缩放错误侦测） ✅（2026-12-10）
 - 032 stl-z-height-slice — 按高度分层统计截面积（打印时间粗估）
 - 033 mesh-edge-audit — 边长分布/极小边统计（网格质量预警）
 - 034 aligner-stage-plan — 矫治步骤表（附件/附件位点）CSV 校验

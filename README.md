@@ -53,6 +53,8 @@ Rules for this repo:
 
 | 30 | [tools-index-gen](tools/day30-tools-index-gen/) | Tool index generator & checker: scan tools/ tree, build Markdown index from READMEs, flag missing/stale rows |
 
+| 31 | [stl-scale-check](tools/day31-stl-scale-check/) | STL bounding box vs target size: per-axis deviation, PASS/WARN/FAIL, 25.4x/10x/110% scale-error diagnosis |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
