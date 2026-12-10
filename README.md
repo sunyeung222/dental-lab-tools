@@ -59,6 +59,8 @@ Rules for this repo:
 
 | 33 | [mesh-edge-audit](tools/day33-mesh-edge-audit/) | Mesh quality audit: edge-length distribution, micro/long edges, slivers, manifoldness |
 
+| 34 | [aligner-stage-plan](tools/day34-aligner-stage-plan/) | Aligner stage-plan CSV validator: stage sequence, FDI attachments, IPR, wear days |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
