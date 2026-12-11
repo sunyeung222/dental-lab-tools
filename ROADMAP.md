@@ -49,7 +49,7 @@
 - 034 aligner-stage-plan — 矫治步骤表（附件/附件位点）CSV 校验 ✅（2026-12-10）
 - 035 thermo-cycle-count — 热成型机台日产能与膜片消耗日报 ✅（2026-12-11）
 - 036 disinfect-log — 清洗消毒记录模板（浓度/时间/操作者） ✅（2026-12-11）
-- 037 polish-time-est — 打磨工时估算（按周长/附件数）
+- 037 polish-time-est — 打磨工时估算（按周长/附件数） ✅（2026-12-11）
 - 038 package-checklist — 包装前核对清单生成（按订单项）
 - 039 febio-mat-check — .feb 材料参数区间合理性检查
 - 040 febio-bc-summary — .feb 边界/接触定义摘要提取

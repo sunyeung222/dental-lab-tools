@@ -65,6 +65,8 @@ Rules for this repo:
 
 | 36 | [disinfect-log](tools/day36-disinfect-log/) | Cleaning/disinfection log: numbered blank sheet + checker (agent/concentration/contact/operator, SOP minimums) |
 
+| 37 | [polish-time-est](tools/day37-polish-time-est/) | Polishing time estimate: edge perimeter x attachments x finish grade vs shift capacity / overflow |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
