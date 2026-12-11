@@ -63,6 +63,8 @@ Rules for this repo:
 
 | 35 | [thermo-cycle-count](tools/day35-thermo-cycle-count/) | Thermoforming daily report: cycles, yield, film sheets by type, scrap Pareto, utilisation |
 
+| 36 | [disinfect-log](tools/day36-disinfect-log/) | Cleaning/disinfection log: numbered blank sheet + checker (agent/concentration/contact/operator, SOP minimums) |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
