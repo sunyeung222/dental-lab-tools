@@ -61,6 +61,8 @@ Rules for this repo:
 
 | 34 | [aligner-stage-plan](tools/day34-aligner-stage-plan/) | Aligner stage-plan CSV validator: stage sequence, FDI attachments, IPR, wear days |
 
+| 35 | [thermo-cycle-count](tools/day35-thermo-cycle-count/) | Thermoforming daily report: cycles, yield, film sheets by type, scrap Pareto, utilisation |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License

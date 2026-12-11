@@ -47,7 +47,7 @@
 - 032 stl-z-height-slice — 按高度分层统计截面积（打印时间粗估） ✅（2026-12-10）
 - 033 mesh-edge-audit — 边长分布/极小边统计（网格质量预警） ✅（2026-12-10）
 - 034 aligner-stage-plan — 矫治步骤表（附件/附件位点）CSV 校验 ✅（2026-12-10）
-- 035 thermo-cycle-count — 热成型机台日产能与膜片消耗日报
+- 035 thermo-cycle-count — 热成型机台日产能与膜片消耗日报 ✅（2026-12-11）
 - 036 disinfect-log — 清洗消毒记录模板（浓度/时间/操作者）
 - 037 polish-time-est — 打磨工时估算（按周长/附件数）
 - 038 package-checklist — 包装前核对清单生成（按订单项）
