@@ -69,6 +69,8 @@ Rules for this repo:
 
 | 38 | [package-checklist](tools/day38-package-checklist/) | Packaging checklist + stage-completeness check: duplicate/missing stages, label mismatch, HOLD/READY per order |
 
+| 39 | [febio-mat-check](tools/day39-febio-mat-check/) | FEBio material sanity check: E/v/density ranges, Mooney-Rivlin & Ogden sign stability, derived mu/K, Pa-vs-MPa slip detection |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
