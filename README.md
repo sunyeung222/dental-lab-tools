@@ -71,6 +71,8 @@ Rules for this repo:
 
 | 39 | [febio-mat-check](tools/day39-febio-mat-check/) | FEBio material sanity check: E/v/density ranges, Mooney-Rivlin & Ogden sign stability, derived mu/K, Pa-vs-MPa slip detection |
 
+| 40 | [febio-bc-summary](tools/day40-febio-bc-summary/) | FEBio BC/load/contact summary with dangling node-set, surface and load-curve reference checks |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
