@@ -67,6 +67,8 @@ Rules for this repo:
 
 | 37 | [polish-time-est](tools/day37-polish-time-est/) | Polishing time estimate: edge perimeter x attachments x finish grade vs shift capacity / overflow |
 
+| 38 | [package-checklist](tools/day38-package-checklist/) | Packaging checklist + stage-completeness check: duplicate/missing stages, label mismatch, HOLD/READY per order |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
