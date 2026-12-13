@@ -75,6 +75,8 @@ Rules for this repo:
 
 | 41 | [insole-thickness-map](tools/day41-insole-thickness-map/) | Insole zone-thickness table -> heatmap CSV (L/R, 0-1 normalised) + thin/thick/step/asymmetry checks |
 
+| 42 | [foot-scan-bbox](tools/day42-foot-scan-bbox/) | Foot-scan point cloud -> robust bounding box, inch/rotated-axis traps, insole blank size with trim margins |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License

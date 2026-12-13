@@ -54,7 +54,7 @@
 - 039 febio-mat-check — .feb 材料参数区间合理性检查 ✅（2026-12-12）
 - 040 febio-bc-summary — .feb 边界/接触定义摘要提取 ✅（2026-12-12）
 - 041 insole-thickness-map — 鞋垫分区厚度表→热力数据 CSV ✅（2026-12-13）
-- 042 foot-scan-bbox — 足部扫描包围盒→鞋垫毛坯尺寸建议
+- 042 foot-scan-bbox — 足部扫描包围盒→鞋垫毛坯尺寸建议 ✅（2026-12-13）
 - 043 pressure-asymmetry — 左右足压力不对称指数计算
 - 044 gait-cycle-split — 步态周期 CSV 按峰值切分周期
 - 045 csv-unit-convert — 检测数据单位批量换算（mil/mm/inch/psi/kPa）
