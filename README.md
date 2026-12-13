@@ -73,6 +73,8 @@ Rules for this repo:
 
 | 40 | [febio-bc-summary](tools/day40-febio-bc-summary/) | FEBio BC/load/contact summary with dangling node-set, surface and load-curve reference checks |
 
+| 41 | [insole-thickness-map](tools/day41-insole-thickness-map/) | Insole zone-thickness table -> heatmap CSV (L/R, 0-1 normalised) + thin/thick/step/asymmetry checks |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
