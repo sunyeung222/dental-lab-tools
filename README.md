@@ -81,6 +81,8 @@ Rules for this repo:
 
 | 44 | [gait-cycle-split](tools/day44-gait-cycle-split/) | Plantar-pressure time series -> gait cycles peak-to-peak: duration, cadence, peak, impulse, stance fraction, CV% |
 
+| 45 | [csv-unit-convert](tools/day45-csv-unit-convert/) | QC CSV unit conversion by column (mil/mm/inch, psi/kPa, lbf/N): header rename, exact factors, cross-dimension refusal |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
