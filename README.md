@@ -79,6 +79,8 @@ Rules for this repo:
 
 | 43 | [pressure-asymmetry](tools/day43-pressure-asymmetry/) | Left/right plantar pressure -> per-zone asymmetry index, load share, screening flags (relative, not absolute, gaps) |
 
+| 44 | [gait-cycle-split](tools/day44-gait-cycle-split/) | Plantar-pressure time series -> gait cycles peak-to-peak: duration, cadence, peak, impulse, stance fraction, CV% |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
