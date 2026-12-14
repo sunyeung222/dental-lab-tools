@@ -58,7 +58,7 @@
 - 043 pressure-asymmetry — 左右足压力不对称指数计算 ✅（2026-12-13）
 - 044 gait-cycle-split — 步态周期 CSV 按峰值切分周期 ✅（2026-12-14）
 - 045 csv-unit-convert — 检测数据单位批量换算（mil/mm/inch/psi/kPa） ✅（2026-12-14）
-- 046 deviation-cap-chart — 偏差数据过程能力粗算（Cp/Cpk，标注样本量）
+- 046 deviation-cap-chart — 偏差数据过程能力粗算（Cp/Cpk，标注样本量） ✅（2026-12-14）
 - 047 complaint-log-class — 客诉记录分类统计模板
 - 048 risk-matrix-gen — 风险矩阵（严重度×发生度）表生成（ISO 14971 练习口径）
 - 049 audit-finding-tracker — 审核不符合项跟踪表

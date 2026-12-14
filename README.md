@@ -83,6 +83,8 @@ Rules for this repo:
 
 | 45 | [csv-unit-convert](tools/day45-csv-unit-convert/) | QC CSV unit conversion by column (mil/mm/inch, psi/kPa, lbf/N): header rename, exact factors, cross-dimension refusal |
 
+| 46 | [deviation-cap-chart](tools/day46-deviation-cap-chart/) | Deviation measurements -> Cp/Cpk + spec-marked histogram, OOS rate, small-n and zero-variance honesty guards |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
