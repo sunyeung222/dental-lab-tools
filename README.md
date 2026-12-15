@@ -87,6 +87,8 @@ Rules for this repo:
 
 | 47 | [complaint-log-class](tools/day47-complaint-log-class/) | Complaint log: bilingual keyword auto-classification, category/device/month counts, overdue-by-severity, vigilance-screen flags |
 
+| 48 | [risk-matrix-gen](tools/day48-risk-matrix-gen/) | 5x5 severity x probability risk matrix (ISO 14971 practice): initial vs residual zones, ALARP/unacceptable list, missing-control flags |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
