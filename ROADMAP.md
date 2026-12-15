@@ -61,7 +61,7 @@
 - 046 deviation-cap-chart — 偏差数据过程能力粗算（Cp/Cpk，标注样本量） ✅（2026-12-14）
 - 047 complaint-log-class — 客诉记录分类统计模板 ✅（2026-12-15）
 - 048 risk-matrix-gen — 风险矩阵（严重度×发生度）表生成（ISO 14971 练习口径） ✅（2026-12-15）
-- 049 audit-finding-tracker — 审核不符合项跟踪表
+- 049 audit-finding-tracker — 审核不符合项跟踪表 ✅（2026-12-15）
 - 050 change-control-log — 变更控制记录模板与编号
 - 051 equipment-maint-due — 设备保养到期清单（打印/成型/激光）
 - 052 resin-temp-log — 树脂储存温度记录汇总与超限标记

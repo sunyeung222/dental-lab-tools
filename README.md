@@ -89,6 +89,8 @@ Rules for this repo:
 
 | 48 | [risk-matrix-gen](tools/day48-risk-matrix-gen/) | 5x5 severity x probability risk matrix (ISO 14971 practice): initial vs residual zones, ALARP/unacceptable list, missing-control flags |
 
+| 49 | [audit-finding-tracker](tools/day49-audit-finding-tracker/) | Audit findings: open by grade/process/clause/owner, aging, overdue & due-soon, open majors, closed-without-evidence flags |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
