@@ -85,6 +85,8 @@ Rules for this repo:
 
 | 46 | [deviation-cap-chart](tools/day46-deviation-cap-chart/) | Deviation measurements -> Cp/Cpk + spec-marked histogram, OOS rate, small-n and zero-variance honesty guards |
 
+| 47 | [complaint-log-class](tools/day47-complaint-log-class/) | Complaint log: bilingual keyword auto-classification, category/device/month counts, overdue-by-severity, vigilance-screen flags |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
