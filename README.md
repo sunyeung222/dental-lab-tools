@@ -93,6 +93,8 @@ Rules for this repo:
 
 | 50 | [stl-printability-batch](tools/day50-stl-printability-batch/) | Batch dental-STL printability verdict: watertightness, flipped normals, inch/mm size trap, wall-thickness estimate, overhang, dust shells |
 
+| 51 | [change-control-log](tools/day51-change-control-log/) | Change-control ledger: open by status/category/risk, overdue implementation & effectiveness checks, high-risk-without-validation and fake-closure flags, next CC number |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License

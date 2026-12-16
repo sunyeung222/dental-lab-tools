@@ -63,7 +63,7 @@
 - 048 risk-matrix-gen — 风险矩阵（严重度×发生度）表生成（ISO 14971 练习口径） ✅（2026-12-15）
 - 049 audit-finding-tracker — 审核不符合项跟踪表 ✅（2026-12-15）
 - 050 stl-printability-batch — 批量检测 STL 牙齿模型是否可打印（水密/翻转/尺寸/壁厚估计/悬垂/碎片壳，jinwu 2026-12-16 点题插入，原 050 起条目顺延一位，总数 90→91） ✅（2026-12-16）
-- 051 change-control-log — 变更控制记录模板与编号
+- 051 change-control-log — 变更控制记录模板与编号 ✅（2026-12-16）
 - 052 equipment-maint-due — 设备保养到期清单（打印/成型/激光）
 - 053 resin-temp-log — 树脂储存温度记录汇总与超限标记
 - 054 workorder-merge — 多工单 CSV 合并去重
