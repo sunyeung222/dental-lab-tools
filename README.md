@@ -91,6 +91,8 @@ Rules for this repo:
 
 | 49 | [audit-finding-tracker](tools/day49-audit-finding-tracker/) | Audit findings: open by grade/process/clause/owner, aging, overdue & due-soon, open majors, closed-without-evidence flags |
 
+| 50 | [stl-printability-batch](tools/day50-stl-printability-batch/) | Batch dental-STL printability verdict: watertightness, flipped normals, inch/mm size trap, wall-thickness estimate, overhang, dust shells |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License

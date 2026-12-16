@@ -1,4 +1,4 @@
-# 30 天 × 每天 3 个小工具路线（共 90 个，全部贴 jinwu 背景：矫治器生产 / 牙科3D打印 / 矫形鞋垫 / 热成型 / QMS）
+# 30 天 × 每天 3 个小工具路线（共 91 个，含 050 点题插入顺延，全部贴 jinwu 背景：矫治器生产 / 牙科3D打印 / 矫形鞋垫 / 热成型 / QMS）
 仓库：dental-lab-tools（公开，MIT）· 节奏：每天 3 个，不定时上传；每个写完+自测通过才推送
 范围（jinwu 2026-12-04 17:17 定死）：只做 **3D 打印医疗器械** 相关——术前解剖模型、术中手术导板、术后固定支具/外固定、矫形器、植入物、齿科（固定/活动义齿、正畸、种植）、手术缝合线等及其生产质检工具。通用办公/学术类工具一律不做。
 原则：纯标准库优先、零或少依赖；每个工具带 README（中英）与自测；只用合成/公开示例数据，不含公司与患者数据。
@@ -42,7 +42,7 @@
 - 029 material-usage-est — 膜片/树脂单耗估算（按包围盒与层高） ✅（2026-12-10）
 - 030 tools-index-gen — 全仓工具索引页自动生成 ✅（2026-12-10）
 
-## 第 2 批（Day 11–20，工具 031–060）：进阶与数据处理
+## 第 2 批（Day 11–20，工具 031–061）：进阶与数据处理
 - 031 stl-scale-check — STL 尺寸与目标尺寸偏差比对（缩放错误侦测） ✅（2026-12-10）
 - 032 stl-z-height-slice — 按高度分层统计截面积（打印时间粗估） ✅（2026-12-10）
 - 033 mesh-edge-audit — 边长分布/极小边统计（网格质量预警） ✅（2026-12-10）
@@ -62,46 +62,47 @@
 - 047 complaint-log-class — 客诉记录分类统计模板 ✅（2026-12-15）
 - 048 risk-matrix-gen — 风险矩阵（严重度×发生度）表生成（ISO 14971 练习口径） ✅（2026-12-15）
 - 049 audit-finding-tracker — 审核不符合项跟踪表 ✅（2026-12-15）
-- 050 change-control-log — 变更控制记录模板与编号
-- 051 equipment-maint-due — 设备保养到期清单（打印/成型/激光）
-- 052 resin-temp-log — 树脂储存温度记录汇总与超限标记
-- 053 workorder-merge — 多工单 CSV 合并去重
-- 054 barcode-text-verify — 条码文本长度/字符集校验
-- 055 date-shift-calc — 生产日期/到期日批量推算
-- 056 guide-design-check — 手术导板设计参数核对（套筒孔位/导板厚度/固位方式 CSV 核对表）
-- 057 workorder-priority — 工单优先级排序（按交期/工序状态/加急标记，输出今日先做清单）
-- 058 denture-base-thickness — 活动义齿基托厚度测点统计（测点 CSV→均值/最薄点/超差）
-- 059 implant-spec-matrix — 种植体/植入物规格矩阵生成（直径×长度×平台，选型速查表）
-- 060 mid-release-pack — 中期打包 v0.5.0 + 索引刷新
+- 050 stl-printability-batch — 批量检测 STL 牙齿模型是否可打印（水密/翻转/尺寸/壁厚估计/悬垂/碎片壳，jinwu 2026-12-16 点题插入，原 050 起条目顺延一位，总数 90→91） ✅（2026-12-16）
+- 051 change-control-log — 变更控制记录模板与编号
+- 052 equipment-maint-due — 设备保养到期清单（打印/成型/激光）
+- 053 resin-temp-log — 树脂储存温度记录汇总与超限标记
+- 054 workorder-merge — 多工单 CSV 合并去重
+- 055 barcode-text-verify — 条码文本长度/字符集校验
+- 056 date-shift-calc — 生产日期/到期日批量推算
+- 057 guide-design-check — 手术导板设计参数核对（套筒孔位/导板厚度/固位方式 CSV 核对表）
+- 058 workorder-priority — 工单优先级排序（按交期/工序状态/加急标记，输出今日先做清单）
+- 059 denture-base-thickness — 活动义齿基托厚度测点统计（测点 CSV→均值/最薄点/超差）
+- 060 implant-spec-matrix — 种植体/植入物规格矩阵生成（直径×长度×平台，选型速查表）
+- 061 mid-release-pack — 中期打包 v0.5.0 + 索引刷新
 
-## 第 3 批（Day 21–30，工具 061–090）：综合应用与收官
-- 061 stl-batch-report — 文件夹 STL 批量体检报告（调用 001 逻辑）
-- 062 nesting-report-pdf — 排版利用率报告（Markdown 输出）
-- 063 thermoform-qc-join — 成型参数与测厚结果按编号关联汇总
-- 064 aligner-tray-map — 矫治器托盘位号映射表
-- 065 print-failure-log — 打印失败记录分类统计
-- 066 support-volume-est — 支撑体积粗估（按悬垂角近似）
-- 067 insole-order-check — 鞋垫订单参数完整性校验
-- 068 febio-run-plan — FEBio 批量运行清单生成（参数组合表）
-- 069 febio-result-compare — 两次 FEBio 结果日志对比摘要
-- 070 plantar-report — 足底分区+峰值一页报告（Markdown）
-- 071 qc-monthly-rollup — 月度质检数据汇总（CSV 进出）
-- 072 capa-aging-chart — CAPA 账龄分布统计
-- 073 doc-expiry-radar — 受控文件/证书到期雷达（90/30/7 天）
-- 074 training-gap-report — 培训矩阵缺口报告（岗位×人员）
-- 075 supplier-monthly — 供方月度评分汇总
-- 076 inventory-minmax — 膜片/树脂安全库存 min-max 计算
-- 077 shift-output-stats — 班次产量统计（按工序）
-- 078 energy-print-est — 打印用电粗估（功率×时长）
-- 079 file-naming-lint — 文件夹命名规范全量检查
-- 080 brace-size-grid — 术后固定支具尺码分级表（肢体围度→尺码与打印缩放比）
-- 081 forming-record-search — 热成型记录检索（按病例编号/日期/机台查 CSV 历史记录）
-- 082 suture-spec-table — 手术缝合线规格速查表生成（USP 号数/线径范围/常用针型匹配）
-- 083 preop-model-check — 术前解剖模型打印前核对（缩放比例/关键尺寸/标注清单）
-- 084 material-expiry-alert — 膜片/树脂批次有效期预警（库存 CSV→30/7 天到期清单）
-- 085 print-queue-planner — 多机台打印任务排队与交期估算（任务时长+机台占用→完成时间表）
-- 086 repo-health-check — 全仓自测一键跑 + 结果汇总
-- 087 demo-data-gen — 合成示例数据生成器（供各工具演示）
-- 088 quick-start-pack — 一页快速上手（全部工具命令速查）
-- 089 final-index — 最终索引页与分类导航
-- 090 final-release — v1.0.0 收官 + 项目总结（LinkedIn 素材）
+## 第 3 批（Day 21–30，工具 062–091）：综合应用与收官
+- 062 stl-batch-report — 文件夹 STL 批量体检报告（调用 001 逻辑）
+- 063 nesting-report-pdf — 排版利用率报告（Markdown 输出）
+- 064 thermoform-qc-join — 成型参数与测厚结果按编号关联汇总
+- 065 aligner-tray-map — 矫治器托盘位号映射表
+- 066 print-failure-log — 打印失败记录分类统计
+- 067 support-volume-est — 支撑体积粗估（按悬垂角近似）
+- 068 insole-order-check — 鞋垫订单参数完整性校验
+- 069 febio-run-plan — FEBio 批量运行清单生成（参数组合表）
+- 070 febio-result-compare — 两次 FEBio 结果日志对比摘要
+- 071 plantar-report — 足底分区+峰值一页报告（Markdown）
+- 072 qc-monthly-rollup — 月度质检数据汇总（CSV 进出）
+- 073 capa-aging-chart — CAPA 账龄分布统计
+- 074 doc-expiry-radar — 受控文件/证书到期雷达（90/30/7 天）
+- 075 training-gap-report — 培训矩阵缺口报告（岗位×人员）
+- 076 supplier-monthly — 供方月度评分汇总
+- 077 inventory-minmax — 膜片/树脂安全库存 min-max 计算
+- 078 shift-output-stats — 班次产量统计（按工序）
+- 079 energy-print-est — 打印用电粗估（功率×时长）
+- 080 file-naming-lint — 文件夹命名规范全量检查
+- 081 brace-size-grid — 术后固定支具尺码分级表（肢体围度→尺码与打印缩放比）
+- 082 forming-record-search — 热成型记录检索（按病例编号/日期/机台查 CSV 历史记录）
+- 083 suture-spec-table — 手术缝合线规格速查表生成（USP 号数/线径范围/常用针型匹配）
+- 084 preop-model-check — 术前解剖模型打印前核对（缩放比例/关键尺寸/标注清单）
+- 085 material-expiry-alert — 膜片/树脂批次有效期预警（库存 CSV→30/7 天到期清单）
+- 086 print-queue-planner — 多机台打印任务排队与交期估算（任务时长+机台占用→完成时间表）
+- 087 repo-health-check — 全仓自测一键跑 + 结果汇总
+- 088 demo-data-gen — 合成示例数据生成器（供各工具演示）
+- 089 quick-start-pack — 一页快速上手（全部工具命令速查）
+- 090 final-index — 最终索引页与分类导航
+- 091 final-release — v1.0.0 收官 + 项目总结（LinkedIn 素材）
