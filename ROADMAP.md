@@ -65,7 +65,7 @@
 - 050 stl-printability-batch — 批量检测 STL 牙齿模型是否可打印（水密/翻转/尺寸/壁厚估计/悬垂/碎片壳，jinwu 2026-12-16 点题插入，原 050 起条目顺延一位，总数 90→91） ✅（2026-12-16）
 - 051 change-control-log — 变更控制记录模板与编号 ✅（2026-12-16）
 - 052 equipment-maint-due — 设备保养到期清单（打印/成型/激光） ✅（2026-12-16）
-- 053 resin-temp-log — 树脂储存温度记录汇总与超限标记
+- 053 resin-temp-log — 树脂储存温度记录汇总与超限标记 ✅（2026-12-16）
 - 054 workorder-merge — 多工单 CSV 合并去重
 - 055 barcode-text-verify — 条码文本长度/字符集校验
 - 056 date-shift-calc — 生产日期/到期日批量推算

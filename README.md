@@ -97,6 +97,8 @@ Rules for this repo:
 
 | 52 | [equipment-maint-due](tools/day52-equipment-maint-due/) | Equipment maintenance due list: last-service + interval (or ledger override), overdue/due-soon sorted by urgency, idle/retired excluded, ledger-error warnings |
 
+| 53 | [resin-temp-log](tools/day53-resin-temp-log/) | Resin storage temperature log: per-unit min/mean/max, out-of-range excursions merged into episodes with peak deviation & batches, logging-gap flags |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
