@@ -95,6 +95,8 @@ Rules for this repo:
 
 | 51 | [change-control-log](tools/day51-change-control-log/) | Change-control ledger: open by status/category/risk, overdue implementation & effectiveness checks, high-risk-without-validation and fake-closure flags, next CC number |
 
+| 52 | [equipment-maint-due](tools/day52-equipment-maint-due/) | Equipment maintenance due list: last-service + interval (or ledger override), overdue/due-soon sorted by urgency, idle/retired excluded, ledger-error warnings |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
