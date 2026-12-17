@@ -99,6 +99,8 @@ Rules for this repo:
 
 | 53 | [resin-temp-log](tools/day53-resin-temp-log/) | Resin storage temperature log: per-unit min/mean/max, out-of-range excursions merged into episodes with peak deviation & batches, logging-gap flags |
 
+| 54 | [workorder-merge](tools/day54-workorder-merge/) | Work-order CSV merge by id: exact dupes dropped, conflicting same-id rows held out with differing fields named, never silently overwritten |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License

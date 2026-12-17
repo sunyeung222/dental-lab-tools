@@ -66,7 +66,7 @@
 - 051 change-control-log — 变更控制记录模板与编号 ✅（2026-12-16）
 - 052 equipment-maint-due — 设备保养到期清单（打印/成型/激光） ✅（2026-12-16）
 - 053 resin-temp-log — 树脂储存温度记录汇总与超限标记 ✅（2026-12-16）
-- 054 workorder-merge — 多工单 CSV 合并去重
+- 054 workorder-merge — 多工单 CSV 合并去重 ✅（2026-12-17）
 - 055 barcode-text-verify — 条码文本长度/字符集校验
 - 056 date-shift-calc — 生产日期/到期日批量推算
 - 057 guide-design-check — 手术导板设计参数核对（套筒孔位/导板厚度/固位方式 CSV 核对表）
