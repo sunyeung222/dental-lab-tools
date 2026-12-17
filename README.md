@@ -101,6 +101,8 @@ Rules for this repo:
 
 | 54 | [workorder-merge](tools/day54-workorder-merge/) | Work-order CSV merge by id: exact dupes dropped, conflicting same-id rows held out with differing fields named, never silently overwritten |
 
+| 55 | [barcode-text-verify](tools/day55-barcode-text-verify/) | Pre-print barcode label check: Code 39/128 charset, EAN-13/UPC-A/ITF-14 check digits with corrections, duplicate-text alarm |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
