@@ -103,6 +103,8 @@ Rules for this repo:
 
 | 55 | [barcode-text-verify](tools/day55-barcode-text-verify/) | Pre-print barcode label check: Code 39/128 charset, EAN-13/UPC-A/ITF-14 check digits with corrections, duplicate-text alarm |
 
+| 56 | [date-shift-calc](tools/day56-date-shift-calc/) | Batch production/expiry dates: days/months (month-end clamped, leap-safe)/business days with holidays, EXPIRED/DUE-SOON flags |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
