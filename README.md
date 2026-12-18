@@ -109,6 +109,8 @@ Rules for this repo:
 
 | 58 | [workorder-priority](tools/day58-workorder-priority/) | Work-order priority queue: overdue/rush/due-date/stage scoring, today's list vs shift capacity |
 
+| 59 | [denture-base-thickness](tools/day59-denture-base-thickness/) | Denture-base thickness points per case/arch: mean/min/max/SD, thinnest point, thin/thick flags |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
