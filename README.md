@@ -107,6 +107,8 @@ Rules for this repo:
 
 | 57 | [guide-design-check](tools/day57-guide-design-check/) | Surgical-guide design check: sleeve-drill clearance, sleeve height, guide thickness, FDI sites, retention |
 
+| 58 | [workorder-priority](tools/day58-workorder-priority/) | Work-order priority queue: overdue/rush/due-date/stage scoring, today's list vs shift capacity |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
