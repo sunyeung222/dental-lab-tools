@@ -105,6 +105,8 @@ Rules for this repo:
 
 | 56 | [date-shift-calc](tools/day56-date-shift-calc/) | Batch production/expiry dates: days/months (month-end clamped, leap-safe)/business days with holidays, EXPIRED/DUE-SOON flags |
 
+| 57 | [guide-design-check](tools/day57-guide-design-check/) | Surgical-guide design check: sleeve-drill clearance, sleeve height, guide thickness, FDI sites, retention |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
