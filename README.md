@@ -111,6 +111,8 @@ Rules for this repo:
 
 | 59 | [denture-base-thickness](tools/day59-denture-base-thickness/) | Denture-base thickness points per case/arch: mean/min/max/SD, thinnest point, thin/thick flags |
 
+| 60 | [implant-spec-matrix](tools/day60-implant-spec-matrix/) | Implant fixture diameter x length matrix per system/platform: holes, duplicate ledger rows, out/low stock, expired lots |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
