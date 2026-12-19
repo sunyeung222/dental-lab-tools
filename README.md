@@ -115,6 +115,8 @@ Rules for this repo:
 
 | 61 | [mid-release-pack](tools/day61-mid-release-pack/) | Release-pack audit: completeness, day gaps/duplicates, root-index match, unfinished-marker & hard-coded-path scan, manifest |
 
+| 62 | [stl-batch-report](tools/day62-stl-batch-report/) | Folder-wide STL health report: bbox/volume/open & non-manifold edges/degenerate faces, PASS/WARN/FAIL with reasons, inch-slip hint |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License

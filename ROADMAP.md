@@ -76,7 +76,7 @@
 - 061 mid-release-pack — 中期打包 v0.5.0 + 索引刷新 ✅（2026-12-19，清单 RELEASE-v0.5.0.md）
 
 ## 第 3 批（Day 21–30，工具 062–091）：综合应用与收官
-- 062 stl-batch-report — 文件夹 STL 批量体检报告（调用 001 逻辑）
+- 062 stl-batch-report — 文件夹 STL 批量体检报告（调用 001 逻辑） ✅（2026-12-19）
 - 063 nesting-report-pdf — 排版利用率报告（Markdown 输出）
 - 064 thermoform-qc-join — 成型参数与测厚结果按编号关联汇总
 - 065 aligner-tray-map — 矫治器托盘位号映射表
