@@ -113,6 +113,8 @@ Rules for this repo:
 
 | 60 | [implant-spec-matrix](tools/day60-implant-spec-matrix/) | Implant fixture diameter x length matrix per system/platform: holes, duplicate ledger rows, out/low stock, expired lots |
 
+| 61 | [mid-release-pack](tools/day61-mid-release-pack/) | Release-pack audit: completeness, day gaps/duplicates, root-index match, unfinished-marker & hard-coded-path scan, manifest |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
