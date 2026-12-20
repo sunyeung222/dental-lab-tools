@@ -117,6 +117,8 @@ Rules for this repo:
 
 | 62 | [stl-batch-report](tools/day62-stl-batch-report/) | Folder-wide STL health report: bbox/volume/open & non-manifold edges/degenerate faces, PASS/WARN/FAIL with reasons, inch-slip hint |
 
+| 63 | [nesting-report-pdf](tools/day63-nesting-report-pdf/) | Nesting utilisation report (Markdown): per-job footprint vs platform, overfull/oversize/duplicate/low-utilisation flags |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
