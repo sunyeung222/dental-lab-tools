@@ -121,6 +121,8 @@ Rules for this repo:
 
 | 64 | [thermoform-qc-join](tools/day64-thermoform-qc-join/) | Thermoforming log x thickness QC join by model_id: mean/min/thinning vs nominal film, floor flags, both orphan kinds |
 
+| 65 | [aligner-tray-map](tools/day65-aligner-tray-map/) | Aligner tray slot map: stage-completeness check (gaps/duplicates/over-total), tray+slot assignment, tick-off grid |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
