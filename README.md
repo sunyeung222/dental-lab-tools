@@ -119,6 +119,8 @@ Rules for this repo:
 
 | 63 | [nesting-report-pdf](tools/day63-nesting-report-pdf/) | Nesting utilisation report (Markdown): per-job footprint vs platform, overfull/oversize/duplicate/low-utilisation flags |
 
+| 64 | [thermoform-qc-join](tools/day64-thermoform-qc-join/) | Thermoforming log x thickness QC join by model_id: mean/min/thinning vs nominal film, floor flags, both orphan kinds |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License

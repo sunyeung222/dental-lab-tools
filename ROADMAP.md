@@ -78,7 +78,7 @@
 ## 第 3 批（Day 21–30，工具 062–091）：综合应用与收官
 - 062 stl-batch-report — 文件夹 STL 批量体检报告（调用 001 逻辑） ✅（2026-12-19）
 - 063 nesting-report-pdf — 排版利用率报告（Markdown 输出） ✅（2026-12-20）
-- 064 thermoform-qc-join — 成型参数与测厚结果按编号关联汇总
+- 064 thermoform-qc-join — 成型参数与测厚结果按编号关联汇总 ✅（2026-12-20）
 - 065 aligner-tray-map — 矫治器托盘位号映射表
 - 066 print-failure-log — 打印失败记录分类统计
 - 067 support-volume-est — 支撑体积粗估（按悬垂角近似）
