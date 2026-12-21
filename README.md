@@ -127,6 +127,8 @@ Rules for this repo:
 
 | 67 | [support-volume-est](tools/day67-support-volume-est/) | STL overhang -> support resin estimate: projected area x mean height x fill, contact points, grams & cost (screening, not a slicer) |
 
+| 68 | [insole-order-check](tools/day68-insole-order-check/) | Insole order check before design: cm/mm slip, size-vs-length, thickness taper, material hardness band, pair completeness, READY/HOLD |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
