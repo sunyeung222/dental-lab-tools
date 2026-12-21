@@ -123,6 +123,8 @@ Rules for this repo:
 
 | 65 | [aligner-tray-map](tools/day65-aligner-tray-map/) | Aligner tray slot map: stage-completeness check (gaps/duplicates/over-total), tray+slot assignment, tick-off grid |
 
+| 66 | [print-failure-log](tools/day66-print-failure-log/) | Print-failure register: bilingual cause classification, Pareto, per-machine/device breakdown, wasted resin & lost time, repeat-job flags |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
