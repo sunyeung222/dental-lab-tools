@@ -81,7 +81,7 @@
 - 064 thermoform-qc-join — 成型参数与测厚结果按编号关联汇总 ✅（2026-12-20）
 - 065 aligner-tray-map — 矫治器托盘位号映射表 ✅（2026-12-20）
 - 066 print-failure-log — 打印失败记录分类统计 ✅（2026-12-21）
-- 067 support-volume-est — 支撑体积粗估（按悬垂角近似）
+- 067 support-volume-est — 支撑体积粗估（按悬垂角近似） ✅（2026-12-21）
 - 068 insole-order-check — 鞋垫订单参数完整性校验
 - 069 febio-run-plan — FEBio 批量运行清单生成（参数组合表）
 - 070 febio-result-compare — 两次 FEBio 结果日志对比摘要

@@ -125,6 +125,8 @@ Rules for this repo:
 
 | 66 | [print-failure-log](tools/day66-print-failure-log/) | Print-failure register: bilingual cause classification, Pareto, per-machine/device breakdown, wasted resin & lost time, repeat-job flags |
 
+| 67 | [support-volume-est](tools/day67-support-volume-est/) | STL overhang -> support resin estimate: projected area x mean height x fill, contact points, grams & cost (screening, not a slicer) |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
