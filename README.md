@@ -129,6 +129,8 @@ Rules for this repo:
 
 | 68 | [insole-order-check](tools/day68-insole-order-check/) | Insole order check before design: cm/mm slip, size-vs-length, thickness taper, material hardness band, pair completeness, READY/HOLD |
 
+| 69 | [febio-run-plan](tools/day69-febio-run-plan/) | FEBio sweep run plan: grid expansion with cap refusal, per-run .feb/.log names + commands, template placeholder check, wall-time estimate |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
