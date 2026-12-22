@@ -133,6 +133,8 @@ Rules for this repo:
 
 | 70 | [febio-result-compare](tools/day70-febio-result-compare/) | Two FEBio logs baseline vs new: verdict/time-reached/iteration regression flags with branchable exit code |
 
+| 71 | [plantar-report](tools/day71-plantar-report/) | One-page Markdown plantar-pressure report: both feet per zone, asymmetry, peak screening flags, data gaps named not zero-filled |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
