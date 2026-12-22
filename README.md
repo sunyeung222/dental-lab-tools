@@ -131,6 +131,8 @@ Rules for this repo:
 
 | 69 | [febio-run-plan](tools/day69-febio-run-plan/) | FEBio sweep run plan: grid expansion with cap refusal, per-run .feb/.log names + commands, template placeholder check, wall-time estimate |
 
+| 70 | [febio-result-compare](tools/day70-febio-result-compare/) | Two FEBio logs baseline vs new: verdict/time-reached/iteration regression flags with branchable exit code |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
