@@ -135,6 +135,8 @@ Rules for this repo:
 
 | 71 | [plantar-report](tools/day71-plantar-report/) | One-page Markdown plantar-pressure report: both feet per zone, asymmetry, peak screening flags, data gaps named not zero-filled |
 
+| 72 | [qc-monthly-rollup](tools/day72-qc-monthly-rollup/) | Monthly QC rollup: first-pass yield, defect ppm, month-over-month delta, defect Pareto, non-reconciling rows named |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
