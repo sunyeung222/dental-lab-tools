@@ -137,6 +137,8 @@ Rules for this repo:
 
 | 72 | [qc-monthly-rollup](tools/day72-qc-monthly-rollup/) | Monthly QC rollup: first-pass yield, defect ppm, month-over-month delta, defect Pareto, non-reconciling rows named |
 
+| 73 | [capa-aging-chart](tools/day73-capa-aging-chart/) | CAPA aging buckets + ASCII chart by owner/source, stale flags, closed-cycle-time yardstick |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
