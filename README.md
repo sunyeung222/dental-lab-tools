@@ -139,6 +139,8 @@ Rules for this repo:
 
 | 73 | [capa-aging-chart](tools/day73-capa-aging-chart/) | CAPA aging buckets + ASCII chart by owner/source, stale flags, closed-cycle-time yardstick |
 
+| 74 | [doc-expiry-radar](tools/day74-doc-expiry-radar/) | Document/certificate expiry radar: EXPIRED/7/30/90-day bands, action list with owners, no-date findings |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
