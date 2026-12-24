@@ -141,6 +141,8 @@ Rules for this repo:
 
 | 74 | [doc-expiry-radar](tools/day74-doc-expiry-radar/) | Document/certificate expiry radar: EXPIRED/7/30/90-day bands, action list with owners, no-date findings |
 
+| 75 | [training-gap-report](tools/day75-training-gap-report/) | Training coverage gaps by role x skill: UNCOVERED/SHORT/SINGLE-POINT flags, expired-retrain-first and one-level-away cross-training lists |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
