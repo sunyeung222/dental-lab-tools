@@ -119,6 +119,8 @@ def analyse(rows, service_level, safety_days, default_review):
 
 
 def fmt(x):
+    if float(x).is_integer():
+        return f"{x:,.0f}"
     return f"{x:,.1f}" if abs(x) < 1000 else f"{x:,.0f}"
 
 

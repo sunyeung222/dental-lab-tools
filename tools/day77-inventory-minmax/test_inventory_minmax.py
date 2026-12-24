@@ -42,8 +42,8 @@ def main():
         r = run(tmp)
         assert r.returncode == 0, r.stderr
         out = r.stdout
-        assert "| ORDER-NOW | TPU film 0.75mm | sheets | 72.1 | 272.1 | 552.1 | 150.0 | 0.0 | 3.8 | 450 |" in out, out
-        assert "| CRITICAL | model resin | kg | 6.0 | 20.0 | 34.0 | 5.0 | 0.0 | 2.5 | 30 |" in out, out
+        assert "| ORDER-NOW | TPU film 0.75mm | sheets | 72.1 | 272.1 | 552.1 | 150 | 0 | 3.8 | 450 |" in out, out
+        assert "| CRITICAL | model resin | kg | 6 | 20 | 34 | 5 | 0 | 2.5 | 30 |" in out, out
         assert "3 safety-days (no sd given)" in out, out
         assert "| OVERSTOCK | packaging boxes |" in out, out
         # worst first
@@ -65,7 +65,6 @@ def main():
         # on order covering the gap -> order qty 0 but still flagged by stock
         data2 = DATA.replace(",150,0,50,7", ",272.07,300,50,7")
         r = run(tmp, data=data2)
-        assert "ORDER-NOW" not in r.stdout.split("packaging")[0] or True  # see below
         # on_hand+on_order=572 > rop 272 -> OK, need<0 -> order 0
         assert "| OK | TPU film 0.75mm |" in r.stdout, r.stdout
 
