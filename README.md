@@ -143,6 +143,8 @@ Rules for this repo:
 
 | 75 | [training-gap-report](tools/day75-training-gap-report/) | Training coverage gaps by role x skill: UNCOVERED/SHORT/SINGLE-POINT flags, expired-retrain-first and one-level-away cross-training lists |
 
+| 76 | [supplier-monthly](tools/day76-supplier-monthly/) | Monthly supplier scorecard from delivery log: fill/on-time/reject rates, weighted score, month-over-month trend, threshold & dropping flags |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License

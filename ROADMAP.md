@@ -90,7 +90,7 @@
 - 073 capa-aging-chart — CAPA 账龄分布统计 ✅（2026-12-23）
 - 074 doc-expiry-radar — 受控文件/证书到期雷达（90/30/7 天） ✅（2026-12-23）
 - 075 training-gap-report — 培训矩阵缺口报告（岗位×人员） ✅（2026-12-24）
-- 076 supplier-monthly — 供方月度评分汇总
+- 076 supplier-monthly — 供方月度评分汇总 ✅（2026-12-24）
 - 077 inventory-minmax — 膜片/树脂安全库存 min-max 计算
 - 078 shift-output-stats — 班次产量统计（按工序）
 - 079 energy-print-est — 打印用电粗估（功率×时长）
