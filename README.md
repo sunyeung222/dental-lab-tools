@@ -149,6 +149,8 @@ Rules for this repo:
 
 | 78 | [shift-output-stats](tools/day78-shift-output-stats/) | Shift output by process x shift: planned/good/scrap/rework, yield, good/hour, OVERCOUNT/SHORT/BELOW-TARGET flags |
 
+| 79 | [energy-print-est](tools/day79-energy-print-est/) | kWh & cost per print/thermoforming job and per unit, idle draw, monthly projection, HIGH-SHARE flag |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
