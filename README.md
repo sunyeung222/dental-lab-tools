@@ -151,6 +151,8 @@ Rules for this repo:
 
 | 79 | [energy-print-est](tools/day79-energy-print-est/) | kWh & cost per print/thermoforming job and per unit, idle draw, monthly projection, HIGH-SHARE flag |
 
+| 80 | [file-naming-lint](tools/day80-file-naming-lint/) | Case/model filename lint: spaces, non-ASCII, final/copy markers, case-only duplicates, reserved names (report only) |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License

@@ -94,7 +94,7 @@
 - 077 inventory-minmax — 膜片/树脂安全库存 min-max 计算 ✅（2026-12-24）
 - 078 shift-output-stats — 班次产量统计（按工序） ✅（2026-12-25）
 - 079 energy-print-est — 打印用电粗估（功率×时长） ✅（2026-12-25）
-- 080 file-naming-lint — 文件夹命名规范全量检查
+- 080 file-naming-lint — 文件夹命名规范全量检查 ✅（2026-12-25）
 - 081 brace-size-grid — 术后固定支具尺码分级表（肢体围度→尺码与打印缩放比）
 - 082 forming-record-search — 热成型记录检索（按病例编号/日期/机台查 CSV 历史记录）
 - 083 suture-spec-table — 手术缝合线规格速查表生成（USP 号数/线径范围/常用针型匹配）
