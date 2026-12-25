@@ -91,8 +91,8 @@
 - 074 doc-expiry-radar — 受控文件/证书到期雷达（90/30/7 天） ✅（2026-12-23）
 - 075 training-gap-report — 培训矩阵缺口报告（岗位×人员） ✅（2026-12-24）
 - 076 supplier-monthly — 供方月度评分汇总 ✅（2026-12-24）
-- 077 inventory-minmax — 膜片/树脂安全库存 min-max 计算
-- 078 shift-output-stats — 班次产量统计（按工序）
+- 077 inventory-minmax — 膜片/树脂安全库存 min-max 计算 ✅（2026-12-24）
+- 078 shift-output-stats — 班次产量统计（按工序） ✅（2026-12-25）
 - 079 energy-print-est — 打印用电粗估（功率×时长）
 - 080 file-naming-lint — 文件夹命名规范全量检查
 - 081 brace-size-grid — 术后固定支具尺码分级表（肢体围度→尺码与打印缩放比）

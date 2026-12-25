@@ -145,6 +145,10 @@ Rules for this repo:
 
 | 76 | [supplier-monthly](tools/day76-supplier-monthly/) | Monthly supplier scorecard from delivery log: fill/on-time/reject rates, weighted score, month-over-month trend, threshold & dropping flags |
 
+| 77 | [inventory-minmax](tools/day77-inventory-minmax/) | Safety stock / reorder point / max level for film & resin from daily use and lead-time variability, order qty in whole packs |
+
+| 78 | [shift-output-stats](tools/day78-shift-output-stats/) | Shift output by process x shift: planned/good/scrap/rework, yield, good/hour, OVERCOUNT/SHORT/BELOW-TARGET flags |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
