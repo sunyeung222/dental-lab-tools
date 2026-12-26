@@ -153,6 +153,8 @@ Rules for this repo:
 
 | 80 | [file-naming-lint](tools/day80-file-naming-lint/) | Case/model filename lint: spaces, non-ASCII, final/copy markers, case-only duplicates, reserved names (report only) |
 
+| 81 | [brace-size-grid](tools/day81-brace-size-grid/) | Post-op brace sizing from limb circumference: XS-XXL bands, print scale vs base model, between-sizes/unit-slip/asymmetry flags |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
