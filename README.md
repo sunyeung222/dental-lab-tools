@@ -157,6 +157,8 @@ Rules for this repo:
 
 | 82 | [forming-record-search](tools/day82-forming-record-search/) | Thermoforming history search across log CSVs: id-normalised case lookup, date/machine/film filters, hit summary with temp/heat ranges |
 
+| 83 | [suture-spec-table](tools/day83-suture-spec-table/) | Suture USP/metric/diameter lookup (incl. metric-2.5 gap) + inventory label-mismatch and expiry check |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
