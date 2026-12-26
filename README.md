@@ -155,6 +155,8 @@ Rules for this repo:
 
 | 81 | [brace-size-grid](tools/day81-brace-size-grid/) | Post-op brace sizing from limb circumference: XS-XXL bands, print scale vs base model, between-sizes/unit-slip/asymmetry flags |
 
+| 82 | [forming-record-search](tools/day82-forming-record-search/) | Thermoforming history search across log CSVs: id-normalised case lookup, date/machine/film filters, hit summary with temp/heat ranges |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
