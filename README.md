@@ -161,6 +161,8 @@ Rules for this repo:
 
 | 84 | [preop-model-check](tools/day84-preop-model-check/) | Pre-op anatomical model pre-print check: scale deviation vs tolerance, inch/cm unit-slip named, left/right label and hollow-wall flags |
 
+| 85 | [material-expiry-alert](tools/day85-material-expiry-alert/) | Film/resin lot expiry alert: effective expiry = min(label, opened + in-use life), EXPIRED/7/30-day bands, FEFO order, quarantine list |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
