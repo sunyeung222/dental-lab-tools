@@ -163,6 +163,8 @@ Rules for this repo:
 
 | 85 | [material-expiry-alert](tools/day85-material-expiry-alert/) | Film/resin lot expiry alert: effective expiry = min(label, opened + in-use life), EXPIRED/7/30-day bands, FEFO order, quarantine list |
 
+| 86 | [print-queue-planner](tools/day86-print-queue-planner/) | Multi-printer queue planner: priority/due ordering, any-job to earliest-free machine, LATE flags with minutes, per-machine utilization |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
