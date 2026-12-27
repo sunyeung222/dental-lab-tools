@@ -159,6 +159,8 @@ Rules for this repo:
 
 | 83 | [suture-spec-table](tools/day83-suture-spec-table/) | Suture USP/metric/diameter lookup (incl. metric-2.5 gap) + inventory label-mismatch and expiry check |
 
+| 84 | [preop-model-check](tools/day84-preop-model-check/) | Pre-op anatomical model pre-print check: scale deviation vs tolerance, inch/cm unit-slip named, left/right label and hollow-wall flags |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
