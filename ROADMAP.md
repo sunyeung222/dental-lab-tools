@@ -102,7 +102,7 @@
 - 085 material-expiry-alert — 膜片/树脂批次有效期预警（库存 CSV→30/7 天到期清单） ✅（2026-12-27）
 - 086 print-queue-planner — 多机台打印任务排队与交期估算（任务时长+机台占用→完成时间表） ✅（2026-12-27）
 - 087 repo-health-check — 全仓自测一键跑 + 结果汇总 ✅（2026-12-28）
-- 088 demo-data-gen — 合成示例数据生成器（供各工具演示）
+- 088 demo-data-gen — 合成示例数据生成器（供各工具演示） ✅（2026-12-28）
 - 089 quick-start-pack — 一页快速上手（全部工具命令速查）
 - 090 final-index — 最终索引页与分类导航
 - 091 final-release — v1.0.0 收官 + 项目总结（LinkedIn 素材）

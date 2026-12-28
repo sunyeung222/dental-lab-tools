@@ -167,6 +167,8 @@ Rules for this repo:
 
 | 87 | [repo-health-check](tools/day87-repo-health-check/) | Whole-repo self-test runner: discovers tools/day*/test_*.py, PASS/FAIL/TIMEOUT/MISSING-TEST table, exit 1 gates a release |
 
+| 88 | [demo-data-gen](tools/day88-demo-data-gen/) | Deterministic synthetic demo dataset (forming/thickness/lots/jobs CSV + arch STL + manifest) with planted anomalies, feeds day64/day85/day86 |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
