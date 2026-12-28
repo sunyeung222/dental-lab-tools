@@ -169,6 +169,8 @@ Rules for this repo:
 
 | 88 | [demo-data-gen](tools/day88-demo-data-gen/) | Deterministic synthetic demo dataset (forming/thickness/lots/jobs CSV + arch STL + manifest) with planted anomalies, feeds day64/day85/day86 |
 
+| 89 | [quick-start-pack](tools/day89-quick-start-pack/) | One-page QUICKSTART.md generator: tools grouped by work area with run commands; --check verifies README/main/test/index completeness |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
