@@ -165,6 +165,8 @@ Rules for this repo:
 
 | 86 | [print-queue-planner](tools/day86-print-queue-planner/) | Multi-printer queue planner: priority/due ordering, any-job to earliest-free machine, LATE flags with minutes, per-machine utilization |
 
+| 87 | [repo-health-check](tools/day87-repo-health-check/) | Whole-repo self-test runner: discovers tools/day*/test_*.py, PASS/FAIL/TIMEOUT/MISSING-TEST table, exit 1 gates a release |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License

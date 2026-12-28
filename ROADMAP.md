@@ -101,7 +101,7 @@
 - 084 preop-model-check — 术前解剖模型打印前核对（缩放比例/关键尺寸/标注清单） ✅（2026-12-27）
 - 085 material-expiry-alert — 膜片/树脂批次有效期预警（库存 CSV→30/7 天到期清单） ✅（2026-12-27）
 - 086 print-queue-planner — 多机台打印任务排队与交期估算（任务时长+机台占用→完成时间表） ✅（2026-12-27）
-- 087 repo-health-check — 全仓自测一键跑 + 结果汇总
+- 087 repo-health-check — 全仓自测一键跑 + 结果汇总 ✅（2026-12-28）
 - 088 demo-data-gen — 合成示例数据生成器（供各工具演示）
 - 089 quick-start-pack — 一页快速上手（全部工具命令速查）
 - 090 final-index — 最终索引页与分类导航
