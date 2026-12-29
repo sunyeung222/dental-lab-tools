@@ -1,13 +1,13 @@
 # Quick start / 快速上手
 
-89 command-line tools for 3D-printed medical-device production (aligners, dental models, guides, braces, insoles) and its quality system. Pure Python standard library; every tool runs the same way:
+90 command-line tools for 3D-printed medical-device production (aligners, dental models, guides, braces, insoles) and its quality system. Pure Python standard library; every tool runs the same way:
 
 ```bash
 python3 tools/<tool-dir>/<script>.py --help    # options
 python3 tools/<tool-dir>/<script>.py --sample  # synthetic demo (most tools)
 ```
 
-共 89 个命令行工具，服务 3D 打印医疗器械生产（矫治器、牙科模型、导板、支具、鞋垫）及其质量体系。纯 Python 标准库；每个工具跑法一致：先 `--help` 看参数，多数工具 `--sample` 可看合成示例。全部示例数据为合成，不含公司/患者数据。
+共 90 个命令行工具，服务 3D 打印医疗器械生产（矫治器、牙科模型、导板、支具、鞋垫）及其质量体系。纯 Python 标准库；每个工具跑法一致：先 `--help` 看参数，多数工具 `--sample` 可看合成示例。全部示例数据为合成，不含公司/患者数据。
 
 ## STL & mesh / STL 与网格 (15)
 
@@ -73,7 +73,7 @@ python3 tools/<tool-dir>/<script>.py --sample  # synthetic demo (most tools)
 | [day83-suture-spec-table](tools/day83-suture-spec-table/) | Suture USP/metric/diameter lookup (incl. metric-2.5 gap) + inventory label-mismatch and expiry check | `python3 tools/day83-suture-spec-table/suture_spec_table.py --help` |
 | [day84-preop-model-check](tools/day84-preop-model-check/) | Pre-op anatomical model pre-print check: scale deviation vs tolerance, inch/cm unit-slip named, left/right label and hollow-wall flags | `python3 tools/day84-preop-model-check/preop_model_check.py --help` |
 
-## QMS & production / 质量体系与生产 (45)
+## QMS & production / 质量体系与生产 (46)
 
 | tool | what it does | run |
 |---|---|---|
@@ -122,6 +122,7 @@ python3 tools/<tool-dir>/<script>.py --sample  # synthetic demo (most tools)
 | [day87-repo-health-check](tools/day87-repo-health-check/) | Whole-repo self-test runner: discovers tools/day*/test_*.py, PASS/FAIL/TIMEOUT/MISSING-TEST table, exit 1 gates a release | `python3 tools/day87-repo-health-check/repo_health_check.py --help` |
 | [day88-demo-data-gen](tools/day88-demo-data-gen/) | Deterministic synthetic demo dataset (forming/thickness/lots/jobs CSV + arch STL + manifest) with planted anomalies, feeds day64/day85/day86 | `python3 tools/day88-demo-data-gen/demo_data_gen.py --help` |
 | [day89-quick-start-pack](tools/day89-quick-start-pack/) | One-page QUICKSTART.md generator: tools grouped by work area with run commands; --check verifies README/main/test/index completeness | `python3 tools/day89-quick-start-pack/quick_start_pack.py --help` |
+| [day90-final-index](tools/day90-final-index/) | Final categorised INDEX.md generator + three-way reconciliation (dirs vs README rows vs ROADMAP), --check gates a release | `python3 tools/day90-final-index/final_index.py --help` |
 
 ## Whole-repo checks / 全仓检查
 

@@ -171,6 +171,8 @@ Rules for this repo:
 
 | 89 | [quick-start-pack](tools/day89-quick-start-pack/) | One-page QUICKSTART.md generator: tools grouped by work area with run commands; --check verifies README/main/test/index completeness |
 
+| 90 | [final-index](tools/day90-final-index/) | Final categorised INDEX.md generator + three-way reconciliation (dirs vs README rows vs ROADMAP), --check gates a release |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
