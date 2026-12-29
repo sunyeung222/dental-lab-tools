@@ -1,8 +1,8 @@
 # Final index / 最终索引
 
-90 command-line tools for 3D-printed medical-device production (clear aligners, dental models, surgical guides, braces, orthotic insoles, implants, sutures) and its quality system. Pure Python standard library, synthetic example data only. Start with [QUICKSTART.md](QUICKSTART.md) for run commands, or pick by work area below.
+91 command-line tools for 3D-printed medical-device production (clear aligners, dental models, surgical guides, braces, orthotic insoles, implants, sutures) and its quality system. Pure Python standard library, synthetic example data only. Start with [QUICKSTART.md](QUICKSTART.md) for run commands, or pick by work area below.
 
-共 90 个命令行工具，服务 3D 打印医疗器械生产（隐形矫治器、牙科模型、手术导板、支具、矫形鞋垫、植入物、缝合线）及其质量体系。纯 Python 标准库，仅合成示例数据。先看 QUICKSTART.md 学跑法，或按下方工作领域选工具。
+共 91 个命令行工具，服务 3D 打印医疗器械生产（隐形矫治器、牙科模型、手术导板、支具、矫形鞋垫、植入物、缝合线）及其质量体系。纯 Python 标准库，仅合成示例数据。先看 QUICKSTART.md 学跑法，或按下方工作领域选工具。
 
 ## By work area / 按工作领域
 
@@ -10,7 +10,7 @@
 - Thermoforming & aligner / 热成型与矫治器: 9 tools
 - Insole & biomechanics / 鞋垫与生物力学: 15 tools
 - Dental & surgical devices / 齿科与外科器械: 5 tools
-- Repo meta-tools / 仓库元工具: 7 tools
+- Repo meta-tools / 仓库元工具: 8 tools
 - QMS & production / 质量体系与生产: 39 tools
 
 ## STL & mesh / STL 与网格 (15)
@@ -77,7 +77,7 @@
 | 83 | [day83-suture-spec-table](tools/day83-suture-spec-table/) | Suture USP/metric/diameter lookup (incl. metric-2.5 gap) + inventory label-mismatch and expiry check |
 | 84 | [day84-preop-model-check](tools/day84-preop-model-check/) | Pre-op anatomical model pre-print check: scale deviation vs tolerance, inch/cm unit-slip named, left/right label and hollow-wall flags |
 
-## Repo meta-tools / 仓库元工具 (7)
+## Repo meta-tools / 仓库元工具 (8)
 
 | # | tool | what it does |
 |---|---|---|
@@ -88,6 +88,7 @@
 | 88 | [day88-demo-data-gen](tools/day88-demo-data-gen/) | Deterministic synthetic demo dataset (forming/thickness/lots/jobs CSV + arch STL + manifest) with planted anomalies, feeds day64/day85/day86 |
 | 89 | [day89-quick-start-pack](tools/day89-quick-start-pack/) | One-page QUICKSTART.md generator: tools grouped by work area with run commands; --check verifies README/main/test/index completeness |
 | 90 | [day90-final-index](tools/day90-final-index/) | Final categorised INDEX.md generator + three-way reconciliation (dirs vs README rows vs ROADMAP), --check gates a release |
+| 91 | [day91-final-release](tools/day91-final-release/) | v1.0.0 release audit + notes generator: refuses readiness over an incomplete repo, coverage by work area, verify-it-yourself commands |
 
 ## QMS & production / 质量体系与生产 (39)
 
@@ -135,5 +136,6 @@
 
 ## Reconciliation / 三方对账
 
-1 mismatch(es) between tool directories, README index and ROADMAP:
-- roadmap 091 final-release: planned, no tools/day91-* directory
+Directories, README index rows and ROADMAP plan lines all agree; every tool has README, main script and self-test.
+
+目录、README 索引行与 ROADMAP 计划行三方一致；每个工具均有 README、主程序与自测。

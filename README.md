@@ -173,6 +173,8 @@ Rules for this repo:
 
 | 90 | [final-index](tools/day90-final-index/) | Final categorised INDEX.md generator + three-way reconciliation (dirs vs README rows vs ROADMAP), --check gates a release |
 
+| 91 | [final-release](tools/day91-final-release/) | v1.0.0 release audit + notes generator: refuses readiness over an incomplete repo, coverage by work area, verify-it-yourself commands |
+
 Full 30-day plan: [ROADMAP.md](ROADMAP.md)
 
 ## License
